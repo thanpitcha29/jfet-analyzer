@@ -22,3 +22,5 @@ Thumbs.db
 # Generated outputs (keep folder via .gitkeep)
 outputs/*
 !outputs/.gitkeep
+!outputs/transfer.png
+
