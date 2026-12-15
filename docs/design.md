@@ -75,6 +75,9 @@
 
 ## 7) Architecture / Data flow
 
+![JFET Analyzer data flow](architecture.png)
+
+
 ```text
 [CLI args / Notebook inputs]
           |
